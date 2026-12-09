@@ -1,91 +1,83 @@
-# 🐧 Shell Scripting – Linux Practice
+# 🐧 Shell Scripting
 
-Welcome to my Shell Scripting repository! 🚀
+Welcome to my Shell Scripting repository! 
 
-This repository contains my daily Shell Scripting practice, Linux commands, and beginner-level automation scripts as I learn Linux and move towards Cloud Engineering and DevOps.
+This repository contains my Shell Scripting learning journey, Linux automation practice, and beginner-friendly scripts.
+
+I am learning Shell Scripting to improve my Linux administration and Cloud/DevOps engineering skills.
 
 ## 🎯 Learning Objectives
 
-- Understand Bash Shell and Shell Scripting.
-- Learn variables and user input.
-- Work with conditional statements.
+- Understand Shell Scripting fundamentals.
+- Work with variables and user input.
+- Use conditional statements.
 - Practice loops and functions.
-- Automate repetitive Linux tasks.
-- Build basic automation scripts.
+- Automate Linux tasks.
+- Work with files and directories.
+- Understand pipes and redirection.
+- Analyze Linux logs.
 
 ## 📚 Topics Covered
 
-- [x] Basic Linux Commands
-- [x] Variables
-- [x] User Input
-- [ ] Conditional Statements (if-else)
-- [ ] Loops (for, while)
-- [ ] Functions
-- [ ] File Handling
-- [ ] Automation Scripts
+- Shell Basics
+- Variables
+- User Input
+- Conditional Statements (if-else)
+- Loops (for, while)
+- Functions
+- File Handling
+- File Permissions
+- Command Line Arguments
+- Pipes and Redirection
+- Error Handling
 
-## 💻 Technologies Used
+## 🛠️ Tools & Technologies
 
 - Linux (Ubuntu)
 - Bash Shell
-- WSL (Windows Subsystem for Linux)
 - Git & GitHub
+- WSL (Windows Subsystem for Linux)
 
 ## 📂 Repository Structure
 
 ```text
 Shell-Scripting/
 │
-├── variables.sh
-├── user_input.sh
-├── conditions.sh
-├── loops.sh
-├── functions.sh
+├── Basics/
+├── Variables/
+├── Conditions/
+├── Loops/
+├── Functions/
+├── File-Handling/
 └── README.md
 ```
 
-*Note: Repository structure will grow as I add more scripts.*
+*Repository structure will grow as I learn new concepts.*
 
-## 🚀 Running Shell Scripts
+## 🚀 Practice Goals
 
-1. Clone this repository:
+- Automate repetitive Linux tasks.
+- Create backup scripts.
+- Build a Linux log analyzer.
+- Monitor system resources.
+- Automate file and directory management.
 
-```bash
-git clone YOUR_REPOSITORY_URL
-```
+## 📈 Learning Journey
 
-2. Navigate to the project:
+Currently learning Shell Scripting step by step and practicing Linux automation through hands-on examples.
 
-```bash
-cd Shell-Scripting
-```
-
-3. Give execution permission:
-
-```bash
-chmod +x script.sh
-```
-
-4. Run the script:
-
-```bash
-./script.sh
-```
-
-## 📈 My Learning Journey
-
-I am continuously learning and improving my Shell Scripting skills through hands-on practice and small automation tasks.
-
-**Goal:** Build a strong foundation in Linux, Shell Scripting, Cloud Computing, and DevOps.
-
-## 👨‍💻 Author
+## 👨‍💻 About Me
 
 **Atharva Avhad**
 
 B.Tech Artificial Intelligence and Data Science Student
 
-- GitHub: [atharva00771](https://github.com/atharva00771)
+Aspiring Cloud / DevOps Engineer
+
+📍 Nashik, Maharashtra, India
+
+🔗 GitHub: [atharva00771](https://github.com/atharva00771)
 
 ---
 
-⭐ If you find this repository useful, feel free to explore it!
+⭐ This repository documents my continuous learning and practical experience with Linux and Shell Scripting.
